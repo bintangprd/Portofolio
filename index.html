@@ -6,6 +6,8 @@
     <!-- GANTI: Judul website -->
 
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
 </head>
 <body>
 
@@ -14,16 +16,16 @@
         <h1 class="logo">Portofolio</h1>
         <!-- GANTI: Nama logo -->
         <ul>
-            <li><a href="#">Home</a></li>
-            <li><a href="#">Tentang</a></li>
-            <li><a href="#">Project</a></li>
-            <li><a href="#">Kontak</a></li>
+            <li><a href="index.html">Home</a></li>
+            <li><button class="butt" onclick="scrollToTentang()" >Tentang</button></li>
+            <li><button class="butt" onclick="scrollToProject()" >Project</button></li>
+            <li><button class="butt" onclick="scrollToContact()" >Kontak</button></li>
         </ul>
     </nav>
 
     <!-- ===== HOME ===== -->
     <section id="home" class="home">
-        <h2>Halo, Saya <span>Bintang Putra Rasya Dika</span></h2>
+        <h2>Halo, Saya  <span> Bintang Putra Rasya Dika</span></h2>
         <!-- GANTI: Nama kamu -->
         <p>Web Developer | Designer | Freelancer</p>
         <!-- GANTI: Profesi -->
@@ -42,7 +44,7 @@
 
     <!-- ===== PROJECTS ===== -->
     <section id="projects" class="projects">
-        <h2>Project Saya</h2>
+        <h2 >Project Saya</h2>
 
         <div class="project-list">
             <div class="card">
@@ -66,10 +68,9 @@
     <!-- ===== CONTACT ===== -->
     <section id="contact" class="contact">
         <h2>Kontak</h2>
-        <p>Email: bintangprd14@gmail.com</p>
-        <!-- GANTI: Email -->
-        <p>WhatsApp: 083844398309</p>
-        <!-- GANTI: Nomor -->
+        <p>Email: namaemail@gmail.com</p>
+        <p>WhatsApp: <a href="https://wa.me/+6283844398309"> <i class="fa-solid fa-phone"></i> </a> </p>
+        <p>GitHub: <a href="https://github.com/bintangprd"> <i class="fa-solid fa-user"></i> </a></p>
     </section>
 
     <!-- ===== FOOTER ===== -->
