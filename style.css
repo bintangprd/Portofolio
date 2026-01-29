@@ -83,6 +83,27 @@ nav ul li a {
     font-weight: bold;
 }
 
+section{
+    padding: 60px;
+    border-radius: 10px;
+}
+
+.highlight-glow{
+    animation: glow 0.2s ease-out;    
+}
+
+@keyframes glow{
+    0% {
+        box-shadow: 0 0 0 rgba(158, 199, 8, 0.877);
+    }
+    50% {
+        box-shadow: 0 0 25px rgba(0,255,255,0.9);
+    }
+    100% {
+        box-shadow: 0 0 0 rgba(158, 199, 8, 0.877);
+    }
+}
+
 /* ===== ABOUT ===== */
 .about {
     padding: 60px;
@@ -120,7 +141,7 @@ nav ul li a {
 
 /* ===== FOOTER ===== */
 footer {
-    text-align: center;
+    text-align: left;
     padding: 15px;
     background-color: #000;
     color: white;
